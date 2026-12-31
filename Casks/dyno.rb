@@ -1,10 +1,10 @@
 cask "dyno" do
-  version "1.1.0"
-  sha256 "5ca6af856de58dcc24c4eedd1a86fde285748feae6fab8459aefea6ced5559bd"
+  version "1.2.0"
+  sha256 "a03462eb7046ca68531882a6e59001249a863525104c70ecf1f976b6e512989d"
 
   url "https://github.com/SaryamTech/Dyno/releases/download/v#{version}/Dyno-#{version}-AppleSilicon.dmg"
   name "Dyno"
-  desc "Dynamic Island and keyboard launcher in one native macOS app"
+  desc "Dynamic Island, keyboard launcher, offline file workbench, and local MCP server for macOS"
   homepage "https://github.com/SaryamTech/Dyno"
 
   livecheck do
