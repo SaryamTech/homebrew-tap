@@ -1,6 +1,6 @@
 cask "dyno" do
-  version "1.2.0"
-  sha256 "a03462eb7046ca68531882a6e59001249a863525104c70ecf1f976b6e512989d"
+  version "1.2.1"
+  sha256 "ec6bc8f99a188f437c744c32593da2ee7545969a015602d12f3770ff8130c13c"
 
   url "https://github.com/SaryamTech/Dyno/releases/download/v#{version}/Dyno-#{version}-AppleSilicon.dmg"
   name "Dyno"
